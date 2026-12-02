@@ -17,7 +17,7 @@ def check_new_package(func):
 
     def find_packages(cls, model, products):
         Model = Pool().get(model)
-        for sub_records in grouped_slice(products):
+        for sub_records in grouped_slice(products, count=1000):
             rows = Model.search([
                     ['OR',
                         ('product.template', 'in', list(map(int, sub_records))),
