@@ -74,3 +74,43 @@ msgstr "Empaquetados"
 msgctxt "view:product.template:"
 msgid "Packages"
 msgstr "Empaquetados"
+
+msgctxt "field:product.package,create_date:"
+msgid "Create Date"
+msgstr "Fecha de creación"
+
+msgctxt "field:product.package,create_uid:"
+msgid "Create User"
+msgstr "Usuario de creación"
+
+msgctxt "field:product.package,id:"
+msgid "ID"
+msgstr "ID"
+
+msgctxt "field:product.package,rec_name:"
+msgid "Record Name"
+msgstr "Nombre del registro"
+
+msgctxt "field:product.package,sequence:"
+msgid "Sequence"
+msgstr "Secuencia"
+
+msgctxt "field:product.package,unit_digits:"
+msgid "Unit Digits"
+msgstr "Decimales de la unidad"
+
+msgctxt "field:product.package,write_date:"
+msgid "Write Date"
+msgstr "Fecha de modificación"
+
+msgctxt "field:product.package,write_uid:"
+msgid "Write User"
+msgstr "Usuario de modificación"
+
+msgctxt "field:product.product,default_package:"
+msgid "Default Package"
+msgstr "Paquete por defecto"
+
+msgctxt "model:product.package,string:"
+msgid "Product Package"
+msgstr "Paquete de producto"
